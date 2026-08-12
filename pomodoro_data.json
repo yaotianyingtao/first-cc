@@ -1,0 +1,14 @@
+{
+  "durations": {
+    "work": 25,
+    "short_break": 5,
+    "long_break": 15
+  },
+  "cycles_per_long": 4,
+  "stats": {
+    "date": "2026-08-11",
+    "pomodoros": 0,
+    "focus_minutes": 0
+  },
+  "work_completed": 0
+}
